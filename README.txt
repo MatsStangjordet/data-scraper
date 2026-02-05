@@ -1,7 +1,6 @@
 # Running script
-
 pip install -r requirements.txt
-pythong data-scraper.py -h
+python data-scraper.py -h
 
 # Sourcing files:
 Mainframe
@@ -13,10 +12,13 @@ Mainframe
 		# For user of this script
 		find on server using locate ITM
 		create a tarball move to home directory, set permissions and sftp into this directory
-Pac-data
-	Reach out to PAC TEA for data extract
+# Pac-data 
+# Running the below python script gets all entries from database cps_c_q7 logon es,
+# Running as "python3 cbs-data-extract.py 10" gives 10 entries, no variable gives all.
+python3 cbs-data-extract.py
 
-After a succesful run folder setup shold look like this:
+
+# After a succesful run folder setup shold look like this:
 total 22740
 -rw-r--r--. 1 e787335 e787335    12624 Jul  6 18:00 data-scraper.py
 drwxr-xr-x. 1 e787335 e787335    16770 Jul  6 13:28 ITM

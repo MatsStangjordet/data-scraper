@@ -1,2 +1,4 @@
-pandas
-openpyxl
+openpyxl==3.1.5
+oracledb==3.4.2
+pandas==3.0.0
+tqdm==4.67.2

@@ -1,0 +1,46 @@
+[2026-02-04 15:51:30] Using bank 4702 as reference with 23 file types.
+[2026-02-04 15:51:58] ✅ Built OBS map from ITM.FKFE05.F9.F728HS84.B4702.OBS.CSV (keys: 850)
+[2026-02-04 15:51:58] ✅ 'OBS Matrix' added — non-empty rows: 79
+[2026-02-04 15:52:03] ✅ Saved PM Excel: /home/e787335/Git/data-scraper/Out_Exel_Exports_20260204/4702_20260204.xlsx
+[2026-02-04 15:52:45] ✅ Enriched BM data with PAC for bank 4702
+[2026-02-04 15:52:45] ✅ Built OBS map from ITM.FKFE05.F9.F728BS84.B4702.OBS.CSV.BM (keys: 283)
+[2026-02-04 15:52:45] ✅ 'OBS Matrix' added — non-empty rows: 125
+[2026-02-04 15:52:46] ✅ Saved BM Excel: /home/e787335/Git/data-scraper/Out_Exel_Exports_20260204/4702_BM_20260204.xlsx
+
+📦 Script Summary
+   - Processed 1 banks
+
+🏦 Bank 4702:
+   - Categories merged: 21
+      ✅ BM-KUNDER MED DATTERAVTALE
+      ✅ BM-KUNDER MED GARANTIKONTO
+      ✅ BM-KUNDER MED LÅN
+      ✅ BM-KUNDER MED VALUTAKONTO
+      ✅ BM-KUNDER MED VALUTALAAN
+      ✅ BM-KUNDER MED kassekreditter
+      ✅ FIKTIVE
+      ✅ KAUSJONIST
+      ✅ KUNDER 18-34 ÅR UTEN BSU
+      ✅ KUNDER MED BEVILGNING
+      ✅ KUNDER MED LÅN
+      ✅ KUNDER MED UTENLANDSADRESSE
+      ✅ KUNDER MED VALUTAKONTO
+      ✅ KUNDER OVER 18 ÅR
+      ✅ KUNDER OVER 18 ÅR MED D-NUMMER
+      ✅ KUNDER UNDER 18 ÅR
+      ✅ KUNDER UNDER 18 ÅR MED D-NUMMER
+      ✅ KUNDER UTEN ACTIVE AVTAL
+      ✅ Kunder med bare sparekonto
+      ✅ Kunder over 67år m/bruks & sparekto
+      ✅ P-KUNDER MED VALUTALAAN
+   - Bank does not have category types: 0
+   - Files with errors: 0
+   - Final columns: 20 columns
+
+📊 Dataset Summary
+   - Total rows: 3064
+   - Total columns: 20
+   - Static columns: 9 → ['Kundenummer', 'Konsernnummer', 'Type Kunde', 'Ansvarskode', 'Fornavn                            ', 'Etternavn                          ', 'OBS Matrix', 'AVTALE_IDs', 'Users_PERSONNR:BRUKERTYPE']
+   - Dynamic category columns: 11
+   - Rows with multiple categories: 2549
+
